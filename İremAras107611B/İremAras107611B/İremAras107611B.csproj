@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="girisislemleri1076.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="girisislemleri1076.Designer.cs">
+      <DependentUpon>girisislemleri1076.cs</DependentUpon>
+    </Compile>
     <Compile Include="kategoriler1076.cs" />
     <Compile Include="kategori_Form1.cs">
       <SubType>Form</SubType>
@@ -86,6 +92,9 @@
       <DependentUpon>Urun_islemleriForm3.cs</DependentUpon>
     </Compile>
     <Compile Include="yetkiler1076.cs" />
+    <EmbeddedResource Include="girisislemleri1076.resx">
+      <DependentUpon>girisislemleri1076.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="kategori_Form1.resx">
       <DependentUpon>kategori_Form1.cs</DependentUpon>
     </EmbeddedResource>
